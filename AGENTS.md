@@ -45,3 +45,7 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## JobPilot data boundary
+
+- Keep sample fixtures and local browser persistence behind the typed `JobPilotService` interface so any later integration replaces one adapter without changing page components.
